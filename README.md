@@ -4,6 +4,7 @@
 
 **No mic needed. One elastic rope. Every hour at `:00` UTC, total physics chaos.**
 
+- **Play Instantly in Browser (Zero-Login HTML5 Physics Demo):** https://pjrpjr.github.io/rope-riot-supporter-pack/
 - **Support the game ($5 DRM-free CC0 Pack on Gumroad):** https://panjinrun.gumroad.com/l/rope-riot-supporter-pack
 - **Direct Release Download (v1.0.0, 23.5 MB ZIP):** https://github.com/pjrpjr/rope-riot-supporter-pack/releases/download/v1.0.0/rope_riot_supporter_pack.zip
 - **Roblox Experience (Place `116407567740022` / Universe `10793664382`):** `v5` published with 27/27 Approved CC0 assets (`PRIVATE` pending Roblox new-creator waiting period)
